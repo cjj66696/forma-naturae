@@ -1,5 +1,7 @@
 # Forma Naturae · 自然之形
 
+**[Open the interactive gallery · 在线看展 ↗](https://cjj66696.github.io/forma-naturae/)**
+
 Eight independent cover studies exploring the geometry of computation, matter and gravitational waves. These are concept covers. The scientific sources and visual influences are listed separately below.
 
 八幅科学封面习作。打开 [index.html](index.html) 的本地副本即可离线浏览。选择封面可查看中英文说明，左右方向键翻页，Esc 返回目录。
