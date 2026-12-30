@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="zh-Hans">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Forma Naturae — cjj66696</title>
+<meta name="description" content="Eight illustrated studies, from data structures to gravitational waves. 自然之形 · 科学封面作品选">
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f8f6f1;color:#162c2d;font:16px/1.6 Arial,"Microsoft YaHei",sans-serif}main{max-width:1500px;margin:auto;padding:0 5vw}a,button{color:inherit;text-underline-offset:4px}button{background:none;font:inherit;border:none;cursor:pointer;padding:0}button:focus-visible,a:focus-visible{outline:3px solid #f8813d;outline-offset:3px}a:hover{color:#ac4014}
+header,footer,nav,.meta,.links{display:flex;align-items:center;justify-content:space-between;gap:1em;flex-wrap:wrap}header,footer,.meta,.links,.tag{font:12px/1.55 Consolas,monospace;letter-spacing:.055em}header,footer{padding:21px 0;border-bottom:1px solid #acb7af}header a,footer a{text-decoration:none}header span:before{content:"✳";font-size:24px;vertical-align:middle;margin-right:10px;color:#b94110}h1,h2,h3{font:normal 1em/.98 Georgia,"Times New Roman",serif;margin:0;letter-spacing:-.05em}h1{font-size:clamp(48px,8.5vw,144px)}.intro{display:flex;align-items:end;justify-content:space-between;gap:20px;flex-wrap:wrap;padding:44px 0 36px}.intro p{margin:0 0 3px;font-size:14px;line-height:1.85}nav{justify-content:start;border-top:1px solid #acb7af;padding:14px 0 24px;gap:8px}nav button{border-radius:60px;padding:6px 15px;font-size:13px;border:1px solid #bdc5bd}nav button[aria-pressed=true]{background:#162c2d;color:white;border-color:#162c2d}nav button:hover{border-color:#162c2d}nav output{margin-left:auto;font:14px Consolas,monospace}#grid{display:grid;grid-template-columns:repeat(4,1fr);gap:44px 1.6vw;padding-bottom:65px}article button{width:100%;display:block;text-align:left}img{width:100%;height:auto;display:block}.meta{margin:14px 0 7px;color:#6b716c}.meta b,.tag{color:#a43c12}.meta b{font-size:18px;line-height:1}h3{font-size:clamp(20px,1.7vw,29px);letter-spacing:-.03em;line-height:1.15}article small{display:block;margin-top:5px}article button:hover h3{color:#a43c12}footer{border-top:1px solid #acb7af;border-bottom:0}dialog{padding:0;background:#f8f6f1;color:inherit;border:none;width:min(1080px,94vw);max-height:94dvh}dialog::backdrop{background:#071618d9}.spread{display:grid;grid-template-columns:1fr 1fr}.spread img{object-fit:contain;height:100%;max-height:92dvh;background:#080908}.copy{display:flex;flex-direction:column;justify-content:center;padding:clamp(18px,3.8vw,58px)}h2{font-size:clamp(38px,4vw,65px);margin:12px 0 16px}.copy p{font-size:15px;margin:7px 0}.copy small{color:#526360;margin:12px 0}.links{justify-content:start;padding:12px 0;border-top:1px solid #bdc5bd}.links button{border:1px solid #abb3ab;padding:8px 14px}.close{position:absolute;top:10px;right:10px;width:40px;height:40px;border-radius:50%;font-size:26px;background:#f8f6f1;color:#162c2d}.close:hover,.links button:hover{color:white;background:#162c2d}
+@media(max-width:990px){#grid{grid-template-columns:repeat(2,1fr);gap:34px 3vw}.intro{padding:30px 0}h1{font-size:12.4vw}.spread{display:block}.spread img{max-height:57dvh}.copy{padding:24px}.close{position:sticky;float:right;margin:10px 10px -50px 0;z-index:1}}
+@media(max-width:600px){header,footer{font-size:10px;padding:13px 0}nav{gap:5px}nav button{padding:5px 11px}nav output{font-size:12px}.intro{gap:12px;padding:25px 0}.intro p{font-size:13px}.meta{font-size:10px;margin:9px 0 5px}h3{font-size:19px}article small{font-size:12px}}
+</style>
+<main>
+<header><span>SCIENCE × ART &nbsp; / &nbsp; 01–08</span><a href="https://github.com/cjj66696">CJJ66696 ↗</a></header>
+<div class="intro"><h1>Forma <i>Naturae</i></h1><p>自然之形 &nbsp; / &nbsp; 科学封面作品选<br><span lang="en">Eight studies in structure and signal.</span></p></div>
+<nav aria-label="主题"><button aria-pressed="true">全部</button><button aria-pressed="false">算法</button><button aria-pressed="false">物质</button><button aria-pressed="false">波动</button><output aria-live="polite">08 / 08</output></nav>
+<section id="grid" aria-label="作品"></section>
+<footer><span>CONCEPT COVERS &nbsp; / &nbsp; 独立创作</span><a href="https://github.com/cjj66696/forma-naturae">GITHUB ↗</a></footer>
+</main>
+<dialog aria-labelledby="title"><button class="close" aria-label="关闭">×</button><div class="spread"><img id="plate" alt=""><div class="copy"><div class="tag"></div><h2 lang="en" id="title"></h2><strong></strong><p id="zh"></p><p id="en" lang="en"></p><small></small><div class="links"><a id="ref" target="_blank" rel="noopener">科学来源 ↗</a><a id="data" target="_blank" rel="noopener">资料 ↗</a><a id="full" target="_blank" rel="noopener">大图 ↗</a></div><div class="links"><button id="prev">← 上一幅</button><button id="next">下一幅 →</button></div></div></div></dialog>
+<script>
+const works=[
+ [
+  "moire",
+  "双层晶格的星章",
+  "Stars between two lattices",
+  "物质",
+  "Two graphene sheets make a larger pattern when one turns. The illustration uses 7.34° for clarity. The electronic model uses 1.08°.",
+  "两层石墨烯错开，重叠区亮成孔雀绿。画中转角为 7.34°，便于看清碳网，电子模型的转角为 1.08°。",
+  "10.1073/pnas.1108174108",
+  "Nishapur tile panel · The Met 37.40.26",
+  "https://zenodo.org/records/14567211"
+ ],
+ [
+  "lsm",
+  "压实的白色岩层",
+  "Compacted white strata",
+  "算法",
+  "Each slab spans a range of keys. After 168 simulated flushes, overlapping tables give way to 32 separate walls at the lowest level.",
+  "每块白板覆盖一段键区间。模拟 168 次刷写后，顶层交叠的板片在底层分成 32 道白墙。",
+  "10.1007/s002360050048",
+  "Álvaro Siza · Santa Maria Church",
+  "https://zenodo.org/records/10429384"
+ ],
+ [
+  "inspiral",
+  "双星的旋进",
+  "Spiral of two horizons",
+  "波动",
+  "The edges trace the GW150914 signal at Livingston on the left and Hanford on the right. The central spirals are schematic.",
+  "圆周两侧是引力波事件 GW150914 在利文斯顿和汉福德的记录。中心的两条螺旋示意双黑洞的旋进。",
+  "10.1103/PhysRevLett.116.061102",
+  "Hilma af Klint · The Swan, No. 17",
+  "https://gwosc.org/eventapi/html/GWTC-1-confident/GW150914/v3/"
+ ],
+ [
+  "orbitals",
+  "电子云的花丝",
+  "Orbitals in filigree",
+  "物质",
+  "Openwork shells trace isosurfaces of real hydrogen orbitals. The rows hold one, three, five and seven forms in the s, p, d and f families.",
+  "镂空的壳描出氢原子实轨道的等值面。s、p、d、f 四族依次展开为 1、3、5、7 个形态。",
+  "https://www.columbia.edu/~jcc2161/documents/IQM.pdf#page=82",
+  "Ernst Haeckel · Cyrtoidea, plate 31",
+  "https://winter.group.shef.ac.uk/orbitron/atomic_orbitals/4f/4f_equations.html"
+ ],
+ [
+  "octree",
+  "八叉树的白城",
+  "Towers of the adaptive octree",
+  "算法",
+  "A Barnes–Hut tree subdivides a snapshot of the Palomar 5 star cluster and its tidal tails. Dense regions resolve into smaller cells.",
+  "对 Palomar 5 星团与潮汐尾的模拟快照做自适应八叉树划分。恒星越密集，格子分得越细。",
+  "10.1038/324446a0",
+  "Kazimir Malevich · Architecton Zeta",
+  "https://zenodo.org/records/4739181"
+ ],
+ [
+  "rose",
+  "晶格里的玫瑰窗",
+  "A porous rose",
+  "物质",
+  "A projection of IRMOF-1 along [001] places bonds in the frame and atoms in the glass. The outer tracery is decorative.",
+  "沿 [001] 投影 IRMOF-1 晶胞。化学键变成窗棂，原子位置嵌上玻璃，外圈花纹来自建筑装饰。",
+  "10.1126/science.1067208",
+  "Strasbourg Cathedral · West rose window",
+  "https://github.com/numat/RASPA2/blob/master/structures/mofs/cif/IRMOF-1.cif"
+ ],
+ [
+  "code-city",
+  "代码之城的自发街区",
+  "Self-organized quarters of code",
+  "算法",
+  "Python standard library modules become buildings and imports become streets. The map equation divides this network into eight neighborhoods.",
+  "把 Python 标准库模块建成楼，沿导入关系铺路。用映射方程给这张路网分区，得到八个街区。",
+  "10.1073/pnas.0706851105",
+  "SANAA · New Museum / Moshe Safdie · Habitat 67",
+  "https://docs.python.org/3.13/library/"
+ ],
+ [
+  "mera",
+  "全息因果的阶梯井",
+  "Stepwell of entanglement",
+  "算法",
+  "A schematic MERA network wraps a 64-site Ising chain around a well. Pairs of steps merge at each scale until six levels meet at the center.",
+  "将 64 格点的伊辛链围成井口。MERA 网络每向下一层便合并相邻台阶，六级后汇到中心。",
+  "10.1103/PhysRevLett.99.220405",
+  "Alberto Campo Baeza · Caja Granada / Chand Baori",
+  ""
+ ]
+];
+const $=s=>document.querySelector(s),dialog=$('dialog'),number=i=>String(i+1).padStart(2,'0');
+const file=i=>'plates/'+works[i][0]+'.jpg';
+let current=0,visible=works.map((_,i)=>i);
+function show(i){
+ current=i;
+ const [slug,cn,title,cat,en,zh,ref,art,data]=works[i];
+ $('#plate').src=$('#full').href=file(i);$('#plate').alt=cn;
+ $('.tag').textContent='Nº '+number(i)+'   /   '+cat;
+ $('#title').textContent=title;$('strong').textContent=cn;
+ $('#zh').textContent=zh;$('#en').textContent=en;$('small').textContent='Visual reference · '+art;
+ $('#ref').href=ref.startsWith('https')?ref:'https://doi.org/'+ref;
+ $('#data').hidden=!data;if(data)$('#data').href=data;
+ if(!dialog.open)dialog.showModal();dialog.scrollTop=0;
+}
+works.forEach(([slug,cn,title,cat],i)=>{
+ const item=document.createElement('article');
+ item.innerHTML='<button aria-haspopup="dialog"><img alt="" width="1500" height="2000" loading="'+(i<4?'eager':'lazy')+'" src="'+file(i)+'"><span class="meta">Nº '+number(i)+' / '+cat+'<b>↗</b></span><h3 lang="en">'+title+'</h3><small>'+cn+'</small></button>';
+ item.querySelector('button').onclick=()=>show(i);$('#grid').append(item);
+});
+document.querySelectorAll('nav button').forEach(btn=>btn.onclick=()=>{
+ document.querySelectorAll('nav button').forEach(b=>b.setAttribute('aria-pressed',b===btn));
+ visible=[];document.querySelectorAll('article').forEach((el,i)=>{
+ el.hidden=btn.textContent!=='全部'&&works[i][3]!==btn.textContent;
+ if(!el.hidden)visible.push(i);
+ });
+ $('output').textContent=number(visible.length-1)+' / 08';
+});
+function step(offset){show(visible[(visible.indexOf(current)+offset+visible.length)%visible.length])}
+$('#next').onclick=()=>step(1);$('#prev').onclick=()=>step(-1);
+$('.close').onclick=()=>dialog.close();
+dialog.onkeydown=e=>{if(e.key==='ArrowRight')step(1);if(e.key==='ArrowLeft')step(-1)};
+dialog.onclick=e=>{if(e.target===dialog)dialog.close()};
+</script>
+</html>
